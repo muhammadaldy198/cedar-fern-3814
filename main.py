@@ -10,6 +10,7 @@ LINE = (
 
 
 def main():
+    # One sentence, 125 characters: the apology goes to the wrong person.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE + "\n")
